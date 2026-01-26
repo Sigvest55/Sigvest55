@@ -26,5 +26,5 @@ I'm a data & analytics professional from Oslo, working in the intersection of da
 
 ## 📫 Contact
 
-- LinkedIn: https://www.linkedin.com/in/sigve-aarflot-63ba49126/
+- LinkedIn: https://www.linkedin.com/in/sigve-utg%C3%A5rd-aarflot-63ba49126/
 - Email: sigveaarflot@gmail.com
